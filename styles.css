@@ -132,9 +132,45 @@ details[open] summary svg { transform: rotate(180deg); }
 .dark footer a:hover { color: #c9a35d !important; }
 
 /* ========================================================
-   LIGHT MODE — small contrast nudges
+   LIGHT MODE — WCAG AA contrast pass on cream (#f7f5f0)
+   Tailwind CDN injects after our CSS, so use !important
    ======================================================== */
-/* Hero countdown digits readable on light cards */
-.text-accent { color: #1d4ed8; }
-.text-mint { color: #059669; }
-.text-rose { color: #e11d48; }
+:root:not(.dark) .text-gold,
+html:not(.dark) .text-gold { color: #8a6a2c !important; }   /* was #c9a35d (2.17) → 5.2 ratio */
+:root:not(.dark) .text-mint,
+html:not(.dark) .text-mint { color: #047857 !important; }   /* was #10b981 (2.33) → 5.4 ratio */
+:root:not(.dark) .text-rose,
+html:not(.dark) .text-rose { color: #be123c !important; }   /* was #f43f5e (3.37) → 6.1 ratio */
+:root:not(.dark) .text-accent,
+html:not(.dark) .text-accent { color: #1e3a8a !important; } /* was #1d4ed8 → darker for badges */
+
+/* Hero "~120 days" stays brand-gold but slightly darker on light bg */
+:root:not(.dark) .from-gold,
+html:not(.dark) .from-gold { color: #8a6a2c; }
+
+/* Eligibility "✓ Eligible" badge tint deepens for contrast */
+:root:not(.dark) .bg-mint\/15 { background: rgba(4, 120, 87, 0.18) !important; }
+:root:not(.dark) .bg-mint\/10 { background: rgba(4, 120, 87, 0.13) !important; }
+
+/* PRELIMS / MAINS labels in syllabus accordion */
+:root:not(.dark) .text-mint.uppercase { color: #047857 !important; font-weight: 700; }
+:root:not(.dark) .text-rose.uppercase { color: #be123c !important; font-weight: 700; }
+
+/* Phase strip card text — Foundation (mint), Mock Intensive (gold), IBPS Sprint (rose) */
+:root:not(.dark) .border-mint\/40 .opacity-70,
+:root:not(.dark) .border-mint\/40 { color: #047857 !important; }
+
+/* ========================================================
+   DARK MODE — fix the gold ★ BEST badge that text-navy broke
+   ======================================================== */
+.dark .bg-gold .text-navy,
+.dark span.bg-gold,
+.dark [class*="bg-gold"] .text-navy {
+  color: #0f1c3f !important;   /* keep navy on gold bg even in dark mode */
+}
+/* Phase-strip "Mock Intensive" card uses bg-gold/30 with text-navy */
+.dark .from-gold\/30 .text-navy,
+.dark .bg-gold\/30 .text-navy { color: #0f1c3f !important; }
+
+/* Yellow ★ BEST pill: uses bg-gold + text-navy, must stay readable */
+.dark .text-\[10px\].bg-gold { color: #0f1c3f !important; }

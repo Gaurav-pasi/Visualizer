@@ -1,0 +1,15 @@
+# Plaintext sources — ENCRYPTED into bundle.enc.js for the public repo.
+# Keep these locally to re-run encryption when content changes.
+data.js
+Banking_Exams_2026_Roadmap.md
+encrypt.js
+decrypt-test.js
+
+# OS / editor cruft
+.DS_Store
+Thumbs.db
+desktop.ini
+*.log
+.vscode/
+.idea/
+node_modules/

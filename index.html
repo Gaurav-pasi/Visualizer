@@ -1,0 +1,428 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Banking Exams 2026 — Mumbai Roadmap | BSc IT Edition</title>
+<meta name="description" content="Complete visual roadmap to crack Indian banking exams (SBI, IBPS, RBI, NABARD) for a BSc IT graduate in Mumbai. Calendar, syllabus, YouTube playlists, paid courses, 16-week study plan." />
+<script src="https://cdn.tailwindcss.com"></script>
+<script>
+  tailwind.config = {
+    darkMode: 'class',
+    theme: {
+      extend: {
+        colors: {
+          ink: '#0a0e1a',
+          bg: '#f7f5f0',
+          gold: '#c9a35d',
+          navy: '#0f1c3f',
+          accent: '#1d4ed8',
+          mint: '#10b981',
+          rose: '#f43f5e',
+        },
+        fontFamily: {
+          sans: ['Inter', 'system-ui', 'sans-serif'],
+          serif: ['"Fraunces"', 'Georgia', 'serif'],
+        },
+      },
+    },
+  };
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600;9..144,700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css" />
+</head>
+<body class="bg-bg text-ink font-sans antialiased">
+
+<!-- ============== TOP NAV ============== -->
+<header class="sticky top-0 z-50 backdrop-blur bg-bg/80 border-b border-ink/10">
+  <nav class="max-w-7xl mx-auto px-6 py-3 flex items-center justify-between">
+    <div class="flex items-center gap-2">
+      <div class="w-8 h-8 rounded-md bg-gradient-to-br from-navy to-accent flex items-center justify-center text-white font-bold text-sm">B</div>
+      <span class="font-serif text-lg font-bold tracking-tight">Banking Roadmap</span>
+      <span class="text-xs px-2 py-0.5 rounded-full bg-gold/20 text-navy font-medium">2026</span>
+    </div>
+    <div class="hidden md:flex items-center gap-6 text-sm font-medium">
+      <a href="#exams" class="hover:text-accent transition">Exams</a>
+      <a href="#calendar" class="hover:text-accent transition">Calendar</a>
+      <a href="#syllabus" class="hover:text-accent transition">Syllabus</a>
+      <a href="#youtube" class="hover:text-accent transition">YouTube</a>
+      <a href="#paid" class="hover:text-accent transition">Courses</a>
+      <a href="#roadmap" class="hover:text-accent transition">Roadmap</a>
+      <a href="#toppers" class="hover:text-accent transition">Toppers</a>
+    </div>
+    <button id="themeToggle" class="text-sm border border-ink/20 px-3 py-1.5 rounded-full hover:bg-ink/5 transition">🌗</button>
+  </nav>
+</header>
+
+<!-- ============== HERO ============== -->
+<section class="relative overflow-hidden border-b border-ink/10">
+  <div class="absolute inset-0 bg-gradient-to-br from-navy/5 via-bg to-gold/10 pointer-events-none"></div>
+  <div class="max-w-7xl mx-auto px-6 py-16 md:py-24 relative">
+    <div class="max-w-3xl">
+      <div class="inline-flex items-center gap-2 text-xs font-semibold px-3 py-1 rounded-full bg-mint/10 text-mint border border-mint/30 mb-6">
+        <span class="w-1.5 h-1.5 rounded-full bg-mint animate-pulse"></span>
+        Personalised for BSc IT • Mumbai • 4-5h weekday + 10h weekend
+      </div>
+      <h1 class="font-serif text-5xl md:text-7xl font-bold leading-[1.05] tracking-tight">
+        Crack a <span class="text-accent">Bank Job</span><br/>in
+        <span class="relative inline-block">
+          <span class="text-gold">~120 days</span>
+          <svg class="absolute left-0 bottom-0 w-full" height="10" viewBox="0 0 200 10" preserveAspectRatio="none"><path d="M0 8 Q100 0 200 8" stroke="#c9a35d" stroke-width="3" fill="none"/></svg>
+        </span>
+      </h1>
+      <p class="mt-6 text-lg md:text-xl text-ink/70 leading-relaxed">
+        A complete visual roadmap to the August 2026 banking exam wave — SBI PO, IBPS PO/Clerk, RBI Grade B, NABARD &amp; more.
+        Verified syllabus, topper-validated YouTube playlists, paid course comparison, and a day-by-day 16-week plan.
+      </p>
+
+      <!-- Countdown -->
+      <div class="mt-10 grid grid-cols-2 sm:grid-cols-4 gap-3 max-w-2xl">
+        <div class="bg-white/70 backdrop-blur border border-ink/10 rounded-xl p-4 text-center">
+          <div class="text-xs uppercase tracking-wider text-ink/50">RBI Grade B Notif</div>
+          <div id="cd-rbi" class="text-2xl font-bold font-serif text-accent mt-1">—</div>
+          <div class="text-xs text-ink/60 mt-1">28 Apr 2026</div>
+        </div>
+        <div class="bg-white/70 backdrop-blur border border-ink/10 rounded-xl p-4 text-center">
+          <div class="text-xs uppercase tracking-wider text-ink/50">SBI PO Prelims</div>
+          <div id="cd-sbi" class="text-2xl font-bold font-serif text-accent mt-1">—</div>
+          <div class="text-xs text-ink/60 mt-1">1 Aug 2026</div>
+        </div>
+        <div class="bg-white/70 backdrop-blur border border-ink/10 rounded-xl p-4 text-center">
+          <div class="text-xs uppercase tracking-wider text-ink/50">IBPS PO Prelims</div>
+          <div id="cd-ibps" class="text-2xl font-bold font-serif text-accent mt-1">—</div>
+          <div class="text-xs text-ink/60 mt-1">22 Aug 2026</div>
+        </div>
+        <div class="bg-white/70 backdrop-blur border border-ink/10 rounded-xl p-4 text-center">
+          <div class="text-xs uppercase tracking-wider text-ink/50">IBPS Clerk Prelims</div>
+          <div id="cd-clerk" class="text-2xl font-bold font-serif text-accent mt-1">—</div>
+          <div class="text-xs text-ink/60 mt-1">10 Oct 2026</div>
+        </div>
+      </div>
+
+      <div class="mt-10 flex flex-wrap gap-3">
+        <a href="#roadmap" class="inline-flex items-center gap-2 bg-navy text-white px-6 py-3 rounded-full font-medium hover:bg-accent transition">
+          Show Me the 16-Week Plan
+          <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/></svg>
+        </a>
+        <a href="#exams" class="inline-flex items-center gap-2 border border-ink/20 px-6 py-3 rounded-full font-medium hover:bg-ink/5 transition">
+          See All Eligible Exams
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============== EXAMS ============== -->
+<section id="exams" class="max-w-7xl mx-auto px-6 py-20">
+  <div class="flex items-end justify-between mb-12 flex-wrap gap-4">
+    <div>
+      <div class="text-xs uppercase tracking-widest text-gold font-bold mb-2">Section 01</div>
+      <h2 class="font-serif text-4xl md:text-5xl font-bold">The Banking Exam Universe</h2>
+      <p class="text-ink/60 mt-3 max-w-2xl">All exams below are confirmed open to a BSc IT (3-yr) graduate. Specialist IT-officer posts requiring B.E./MCA are excluded.</p>
+    </div>
+    <div class="text-sm bg-mint/10 text-mint border border-mint/30 px-4 py-2 rounded-full font-medium">
+      ✓ 9 exams eligible
+    </div>
+  </div>
+
+  <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-5" id="examsGrid"></div>
+
+  <!-- Excluded exams -->
+  <div class="mt-12 p-6 rounded-2xl bg-rose/5 border border-rose/20">
+    <h3 class="font-bold text-rose mb-3 flex items-center gap-2">
+      <span class="w-2 h-2 rounded-full bg-rose"></span>
+      Excluded for BSc IT (3-yr) — these need 4-yr B.E./B.Tech or MCA
+    </h3>
+    <ul class="text-sm text-ink/70 space-y-1.5 leading-relaxed">
+      <li>• <strong>IBPS SO IT Officer Scale-I</strong> — needs 4-yr Engg in CS/IT/Electronics or PG</li>
+      <li>• <strong>SEBI Grade A IT stream</strong> — needs B.E./B.Tech CS/IT or MCA/MSc IT</li>
+      <li>• <strong>LIC AAO IT Specialist</strong> — needs B.E./B.Tech IT/CS or MCA</li>
+      <li>• <strong>IBPS SO HR/Marketing/Agri/Law/Rajbhasha</strong> — domain-specific PG required</li>
+    </ul>
+    <p class="mt-3 text-xs text-ink/60 italic">💡 Completing MCA later (1.5–2 yrs) unlocks all of these — they pay ₹55k–₹70k starting with far less competition.</p>
+  </div>
+</section>
+
+<!-- ============== CALENDAR ============== -->
+<section id="calendar" class="bg-navy text-white py-20">
+  <div class="max-w-7xl mx-auto px-6">
+    <div class="mb-12">
+      <div class="text-xs uppercase tracking-widest text-gold font-bold mb-2">Section 02</div>
+      <h2 class="font-serif text-4xl md:text-5xl font-bold">Exam Calendar 2026–27</h2>
+      <p class="text-white/60 mt-3 max-w-2xl">Visual timeline of every prelims and mains date you should circle on the calendar.</p>
+    </div>
+
+    <div class="relative">
+      <!-- Timeline -->
+      <div class="absolute left-4 md:left-1/2 top-0 bottom-0 w-px bg-white/20"></div>
+      <div id="timeline" class="space-y-8"></div>
+    </div>
+
+    <div class="mt-12 text-sm text-white/60 italic">
+      ⚠ Final dates may shift — bookmark <a class="underline" href="https://www.ibps.in" target="_blank">ibps.in</a>, <a class="underline" href="https://www.sbi.co.in/careers" target="_blank">sbi.co.in/careers</a>, <a class="underline" href="https://opportunities.rbi.org.in" target="_blank">opportunities.rbi.org.in</a>, <a class="underline" href="https://www.nabard.org" target="_blank">nabard.org</a>.
+    </div>
+  </div>
+</section>
+
+<!-- ============== ELIGIBILITY CHECKER ============== -->
+<section id="eligibility" class="max-w-7xl mx-auto px-6 py-20">
+  <div class="mb-12">
+    <div class="text-xs uppercase tracking-widest text-gold font-bold mb-2">Section 03</div>
+    <h2 class="font-serif text-4xl md:text-5xl font-bold">BSc IT Eligibility Checker</h2>
+    <p class="text-ink/60 mt-3 max-w-2xl">Live verification — every generalist banking exam accepts "graduation in any discipline".</p>
+  </div>
+
+  <div class="overflow-x-auto rounded-2xl border border-ink/10 bg-white">
+    <table class="w-full text-left text-sm">
+      <thead class="bg-ink/5 text-ink/70 uppercase text-xs tracking-wider">
+        <tr>
+          <th class="px-6 py-4 font-semibold">Exam</th>
+          <th class="px-6 py-4 font-semibold">Required Qualification</th>
+          <th class="px-6 py-4 font-semibold">BSc IT Eligible?</th>
+        </tr>
+      </thead>
+      <tbody id="eligibilityTable" class="divide-y divide-ink/5"></tbody>
+    </table>
+  </div>
+
+  <div class="mt-8 p-6 rounded-2xl bg-gold/10 border border-gold/30">
+    <h3 class="font-bold text-navy mb-2">⚡ Your Hidden Advantage</h3>
+    <p class="text-ink/70 text-sm leading-relaxed">
+      The <strong>Computer Aptitude</strong> section in IBPS PO Mains is worth <strong>45 marks</strong>. Most arts/commerce aspirants struggle with networking, OS, DBMS basics — for you, it's essentially free marks. Light revision = 35+/45.
+    </p>
+  </div>
+</section>
+
+<!-- ============== SYLLABUS ============== -->
+<section id="syllabus" class="bg-bg border-y border-ink/10 py-20">
+  <div class="max-w-7xl mx-auto px-6">
+    <div class="mb-12">
+      <div class="text-xs uppercase tracking-widest text-gold font-bold mb-2">Section 04</div>
+      <h2 class="font-serif text-4xl md:text-5xl font-bold">Detailed Syllabus</h2>
+      <p class="text-ink/60 mt-3 max-w-2xl">~80% common across SBI/IBPS/RBI/NABARD. Master the core 4 subjects, then layer specialty topics.</p>
+    </div>
+
+    <div id="syllabusAccordion" class="space-y-3"></div>
+  </div>
+</section>
+
+<!-- ============== YOUTUBE PLAYLISTS ============== -->
+<section id="youtube" class="max-w-7xl mx-auto px-6 py-20">
+  <div class="mb-12">
+    <div class="text-xs uppercase tracking-widest text-gold font-bold mb-2">Section 05</div>
+    <h2 class="font-serif text-4xl md:text-5xl font-bold">Best YouTube Playlists</h2>
+    <p class="text-ink/60 mt-3 max-w-2xl">Hand-picked, topper-validated. Pick <strong>1 channel per subject</strong> — switching is the #1 reason aspirants stall.</p>
+  </div>
+
+  <!-- Subject tabs -->
+  <div class="flex flex-wrap gap-2 mb-8 border-b border-ink/10 pb-2" id="ytTabs">
+    <button data-tab="quant" class="yt-tab px-4 py-2 rounded-full font-medium text-sm bg-navy text-white">Quant</button>
+    <button data-tab="reasoning" class="yt-tab px-4 py-2 rounded-full font-medium text-sm hover:bg-ink/10">Reasoning</button>
+    <button data-tab="english" class="yt-tab px-4 py-2 rounded-full font-medium text-sm hover:bg-ink/10">English</button>
+    <button data-tab="ga" class="yt-tab px-4 py-2 rounded-full font-medium text-sm hover:bg-ink/10">Banking & GA</button>
+    <button data-tab="rbi" class="yt-tab px-4 py-2 rounded-full font-medium text-sm hover:bg-ink/10">RBI Grade B</button>
+    <button data-tab="marathi" class="yt-tab px-4 py-2 rounded-full font-medium text-sm hover:bg-ink/10">Marathi</button>
+  </div>
+
+  <div id="ytGrid" class="grid md:grid-cols-2 lg:grid-cols-3 gap-5"></div>
+</section>
+
+<!-- ============== PAID COURSES ============== -->
+<section id="paid" class="bg-navy text-white py-20">
+  <div class="max-w-7xl mx-auto px-6">
+    <div class="mb-12">
+      <div class="text-xs uppercase tracking-widest text-gold font-bold mb-2">Section 06</div>
+      <h2 class="font-serif text-4xl md:text-5xl font-bold">Best Paid Courses</h2>
+      <p class="text-white/60 mt-3 max-w-2xl">Vetted from Quora, Reddit & 2024–25 topper interviews. Only buy after 2 weeks of free YouTube to know your weak areas.</p>
+    </div>
+
+    <h3 class="text-gold font-semibold uppercase tracking-wider text-xs mb-4">Bank PO / Clerk</h3>
+    <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-5 mb-12" id="paidPO"></div>
+
+    <h3 class="text-gold font-semibold uppercase tracking-wider text-xs mb-4">RBI Grade B / NABARD</h3>
+    <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-5 mb-8" id="paidRBI"></div>
+
+    <div class="mt-10 p-6 rounded-2xl bg-white/5 border border-white/10">
+      <h4 class="font-bold text-gold mb-3">🎯 Topper-Validated Combos</h4>
+      <ul class="text-sm text-white/80 space-y-2">
+        <li><strong class="text-white">Best (₹35k):</strong> Anuj Jindal (ESI/answer-writing) + EduTap (F&M) + Oliveboard (mocks)</li>
+        <li><strong class="text-white">Budget (₹15k):</strong> ixamBee full course + Oliveboard mocks</li>
+        <li><strong class="text-white">Self-study (₹5k):</strong> Anuj Jindal YouTube + Ramesh Singh Indian Economy + Oliveboard mocks</li>
+        <li><strong class="text-white">Bank PO only (₹6k):</strong> Adda247 Bank Maha Pack OR Oliveboard Super Elite</li>
+        <li><strong class="text-white">Tightest (₹2k):</strong> Career Will + free YouTube + ₹999 PracticeMock series</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- ============== ROADMAP ============== -->
+<section id="roadmap" class="max-w-7xl mx-auto px-6 py-20">
+  <div class="mb-12">
+    <div class="text-xs uppercase tracking-widest text-gold font-bold mb-2">Section 07</div>
+    <h2 class="font-serif text-4xl md:text-5xl font-bold">Your 16-Week Roadmap</h2>
+    <p class="text-ink/60 mt-3 max-w-2xl">19 Apr 2026 → 23 Aug 2026 (IBPS PO Prelims). ~575 study hours available before SBI PO Prelims.</p>
+  </div>
+
+  <!-- Phase cards -->
+  <div class="grid md:grid-cols-5 gap-4 mb-10" id="phaseStrip"></div>
+
+  <!-- Daily split -->
+  <div class="grid md:grid-cols-2 gap-6 mb-10">
+    <div class="p-6 rounded-2xl border border-ink/10 bg-white">
+      <h4 class="font-serif font-bold text-xl mb-4">Weekday split (4–5h)</h4>
+      <ul class="text-sm space-y-3" id="weekdaySplit"></ul>
+    </div>
+    <div class="p-6 rounded-2xl border border-ink/10 bg-gradient-to-br from-gold/10 to-bg">
+      <h4 class="font-serif font-bold text-xl mb-4">Weekend split (10h × 2 days)</h4>
+      <ul class="text-sm space-y-3" id="weekendSplit"></ul>
+    </div>
+  </div>
+
+  <!-- Week-by-week table -->
+  <h3 class="font-serif font-bold text-2xl mb-4">Week-by-week subject focus</h3>
+  <div class="overflow-x-auto rounded-2xl border border-ink/10 bg-white">
+    <table class="w-full text-left text-sm">
+      <thead class="bg-ink/5 text-ink/70 uppercase text-xs tracking-wider">
+        <tr>
+          <th class="px-4 py-3">Wk</th>
+          <th class="px-4 py-3">Quant</th>
+          <th class="px-4 py-3">Reasoning</th>
+          <th class="px-4 py-3">English</th>
+        </tr>
+      </thead>
+      <tbody id="weekTable" class="divide-y divide-ink/5"></tbody>
+    </table>
+  </div>
+</section>
+
+<!-- ============== TOPPER INTERVIEWS ============== -->
+<section id="toppers" class="bg-bg border-y border-ink/10 py-20">
+  <div class="max-w-7xl mx-auto px-6">
+    <div class="mb-12">
+      <div class="text-xs uppercase tracking-widest text-gold font-bold mb-2">Section 08</div>
+      <h2 class="font-serif text-4xl md:text-5xl font-bold">Watch Toppers First</h2>
+      <p class="text-ink/60 mt-3 max-w-2xl">One evening of 4 topper interviews beats a month of "expert tips" videos.</p>
+    </div>
+
+    <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-5" id="topperGrid"></div>
+
+    <div class="mt-10 p-6 rounded-2xl bg-navy text-white">
+      <h4 class="font-bold text-gold mb-3">Recurring takeaways</h4>
+      <ol class="text-sm text-white/80 space-y-2 list-decimal list-inside">
+        <li><strong>General Awareness</strong> is the differentiator — toppers spend MORE time on GA than quant/reasoning in the last 60 days.</li>
+        <li><strong>One teacher per subject</strong> — switching channels mid-prep is the #1 mistake.</li>
+        <li><strong>Mock analysis &gt; mock attempts</strong> — 1 mock + 2h analysis &gt; 3 mocks rushed.</li>
+        <li><strong>Don't skip descriptive</strong> — many cracked SBI PO purely because their essay/letter score was 35+/50.</li>
+        <li><strong>6 months of focused prep</strong> is enough for a fresh graduate.</li>
+      </ol>
+    </div>
+  </div>
+</section>
+
+<!-- ============== HABITS ============== -->
+<section class="max-w-7xl mx-auto px-6 py-20">
+  <div class="mb-12">
+    <div class="text-xs uppercase tracking-widest text-gold font-bold mb-2">Section 09</div>
+    <h2 class="font-serif text-4xl md:text-5xl font-bold">Daily Habits That Compound</h2>
+  </div>
+
+  <div class="grid md:grid-cols-2 gap-4" id="habitsGrid"></div>
+</section>
+
+<!-- ============== ACTION ITEMS ============== -->
+<section class="bg-gradient-to-br from-navy via-accent to-navy text-white py-20">
+  <div class="max-w-7xl mx-auto px-6">
+    <div class="mb-12">
+      <div class="text-xs uppercase tracking-widest text-gold font-bold mb-2">Section 10</div>
+      <h2 class="font-serif text-4xl md:text-5xl font-bold">Next 7 Days</h2>
+      <p class="text-white/70 mt-3 max-w-2xl">Stop reading. Start doing. These five steps determine if you'll write the August exam ready or unprepared.</p>
+    </div>
+
+    <ol class="space-y-4 max-w-4xl" id="actionList"></ol>
+  </div>
+</section>
+
+<!-- ============== FOOTER ============== -->
+<footer class="bg-ink text-white/70 py-12">
+  <div class="max-w-7xl mx-auto px-6">
+    <div class="grid md:grid-cols-4 gap-8 mb-8">
+      <div class="md:col-span-2">
+        <div class="font-serif text-2xl font-bold text-white mb-2">Banking Roadmap 2026</div>
+        <p class="text-sm leading-relaxed">A visual companion to the Banking Exams 2026 roadmap markdown — built for a BSc IT graduate in Mumbai targeting the August 2026 prelims wave.</p>
+      </div>
+      <div>
+        <h4 class="text-white font-semibold mb-3 text-sm">Official Sites</h4>
+        <ul class="text-sm space-y-1.5">
+          <li><a href="https://www.ibps.in" target="_blank" class="hover:text-white">ibps.in</a></li>
+          <li><a href="https://www.sbi.co.in/careers" target="_blank" class="hover:text-white">sbi.co.in/careers</a></li>
+          <li><a href="https://opportunities.rbi.org.in" target="_blank" class="hover:text-white">opportunities.rbi.org.in</a></li>
+          <li><a href="https://www.nabard.org" target="_blank" class="hover:text-white">nabard.org</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4 class="text-white font-semibold mb-3 text-sm">Top Resources</h4>
+        <ul class="text-sm space-y-1.5">
+          <li><a href="https://www.adda247.com/banking/live-classes-study-kit" target="_blank" class="hover:text-white">Adda247 Maha Pack</a></li>
+          <li><a href="https://www.oliveboard.in/banking-insurance-exams/" target="_blank" class="hover:text-white">Oliveboard</a></li>
+          <li><a href="https://anujjindal.in/" target="_blank" class="hover:text-white">Anuj Jindal (RBI)</a></li>
+          <li><a href="https://www.ixambee.com/" target="_blank" class="hover:text-white">ixamBee</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="border-t border-white/10 pt-6 text-xs text-white/50 flex flex-wrap justify-between gap-3">
+      <div>Last updated: 19 April 2026 · Verify exam dates from official sources before applying.</div>
+      <div>Built for <strong class="text-white">Mumbai · BSc IT · 4–5h weekday + 10h weekend</strong></div>
+    </div>
+  </div>
+</footer>
+
+<!-- ============== LOCK SCREEN ============== -->
+<div id="lockScreen" class="fixed inset-0 z-[100] bg-gradient-to-br from-navy via-ink to-navy text-white flex items-center justify-center p-6">
+  <div class="absolute inset-0 opacity-20" style="background-image: radial-gradient(circle at 20% 30%, #c9a35d 0%, transparent 50%), radial-gradient(circle at 80% 70%, #1d4ed8 0%, transparent 50%);"></div>
+  <div class="relative max-w-md w-full bg-white/5 backdrop-blur-xl border border-white/10 rounded-3xl p-8 shadow-2xl">
+    <div class="flex flex-col items-center text-center">
+      <div class="w-16 h-16 rounded-2xl bg-gradient-to-br from-gold to-accent flex items-center justify-center text-2xl mb-5 shadow-lg">🔐</div>
+      <div class="font-serif text-3xl font-bold mb-2">Banking Roadmap</div>
+      <div class="text-white/60 text-sm mb-1">2026 — Mumbai · BSc IT edition</div>
+      <div class="text-white/50 text-xs uppercase tracking-widest mb-6">Encrypted · AES-GCM 256</div>
+
+      <form id="unlockForm" class="w-full space-y-3">
+        <input id="pwInput" type="password" autocomplete="off" required
+          placeholder="Enter access password"
+          class="w-full px-4 py-3 rounded-xl bg-white/10 border border-white/20 text-white placeholder-white/40 focus:outline-none focus:border-gold focus:bg-white/15 transition" />
+        <button type="submit" id="unlockBtn"
+          class="w-full px-4 py-3 rounded-xl bg-gradient-to-br from-gold to-accent text-navy font-bold hover:shadow-xl transition disabled:opacity-50 disabled:cursor-not-allowed">
+          Unlock
+        </button>
+        <div id="pwError" class="hidden text-rose text-sm font-medium pt-2">Wrong password. Try again.</div>
+        <div id="pwLoading" class="hidden text-white/60 text-sm pt-2">Decrypting…</div>
+      </form>
+
+      <div class="mt-6 text-xs text-white/40 leading-relaxed">
+        Content is end-to-end encrypted with PBKDF2 (250k iters) → AES-GCM 256.<br/>
+        The repo is public; the data is unreadable without this password.
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ============== MARKDOWN VIEWER ============== -->
+<div id="mdModal" class="hidden fixed inset-0 z-[90] bg-ink/80 backdrop-blur p-4 md:p-10 overflow-auto">
+  <div class="max-w-4xl mx-auto bg-bg rounded-2xl p-6 md:p-10 shadow-2xl relative">
+    <button id="mdClose" class="absolute top-4 right-4 w-10 h-10 rounded-full bg-ink/10 hover:bg-ink/20 flex items-center justify-center font-bold">✕</button>
+    <h2 class="font-serif text-3xl font-bold mb-6">Source Markdown</h2>
+    <pre id="mdContent" class="whitespace-pre-wrap text-sm leading-relaxed font-mono text-ink/80 bg-white p-6 rounded-xl border border-ink/10 max-h-[70vh] overflow-auto"></pre>
+  </div>
+</div>
+
+<!-- Floating MD button (shown after unlock) -->
+<button id="mdBtn" class="hidden fixed bottom-6 right-6 z-40 bg-navy text-gold font-medium px-5 py-3 rounded-full shadow-lg hover:scale-105 transition">
+  📄 View source MD
+</button>
+
+<script src="bundle.enc.js"></script>
+<script src="script.js"></script>
+</body>
+</html>

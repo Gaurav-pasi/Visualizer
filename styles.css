@@ -57,7 +57,7 @@ details[open] summary svg { transform: rotate(180deg); }
 .dark .text-ink\/60 { color: rgba(241,239,233,0.62) !important; }
 .dark .text-ink\/50 { color: rgba(241,239,233,0.5) !important; }
 .dark .text-ink\/40 { color: rgba(241,239,233,0.4) !important; }
-.dark .text-navy { color: #c9a35d !important; }                /* navy on dark bg → gold */
+.dark .text-navy { color: #e3c074 !important; }                /* navy → light gold for dark bg */
 .dark .text-accent { color: #6fa8ff !important; }              /* lighter blue */
 .dark .text-rose { color: #ff7a8c !important; }
 .dark .text-mint { color: #4ade80 !important; }
@@ -161,16 +161,10 @@ html:not(.dark) .from-gold { color: #8a6a2c; }
 :root:not(.dark) .border-mint\/40 { color: #047857 !important; }
 
 /* ========================================================
-   DARK MODE — fix the gold ★ BEST badge that text-navy broke
+   DARK MODE — text-navy resolution.
+   Default: text-navy on dark page bg is invisible → use light gold.
+   Exception: text-navy ON a SOLID bg-gold pill stays dark navy
+   (the ★ BEST badge — only place using solid bg-gold).
    ======================================================== */
-.dark .bg-gold .text-navy,
-.dark span.bg-gold,
-.dark [class*="bg-gold"] .text-navy {
-  color: #0f1c3f !important;   /* keep navy on gold bg even in dark mode */
-}
-/* Phase-strip "Mock Intensive" card uses bg-gold/30 with text-navy */
-.dark .from-gold\/30 .text-navy,
-.dark .bg-gold\/30 .text-navy { color: #0f1c3f !important; }
-
-/* Yellow ★ BEST pill: uses bg-gold + text-navy, must stay readable */
-.dark .text-\[10px\].bg-gold { color: #0f1c3f !important; }
+.dark span.bg-gold.text-navy,
+.dark .bg-gold.text-navy { color: #0f1c3f !important; }

@@ -80,7 +80,66 @@ window.addEventListener("DOMContentLoaded", async () => {
 });
 
 // ---------- Renderers ----------
+function setText(id, html) { const el = document.getElementById(id); if (el) el.innerHTML = html; }
+
+function renderTexts(t) {
+  setText("heroSubtitle", t.heroSubtitle);
+  setText("examsBadge", "✓ " + t.examsBadge);
+  setText("examsSubtitle", t.examsSubtitle);
+  setText("eligibilitySubtitle", t.eligibilitySubtitle);
+  setText("syllabusSubtitle", t.syllabusSubtitle);
+  setText("youtubeSubtitle", t.youtubeSubtitle);
+  setText("paidSubtitle", t.paidSubtitle);
+  setText("roadmapSubtitle", t.roadmapSubtitle);
+  setText("toppersSubtitle", t.toppersSubtitle);
+  setText("actionsSubtitle", t.actionsSubtitle);
+  setText("calendarSubtitle", t.calendarSubtitle);
+  setText("footerTagline", t.footerTagline);
+  setText("footerBuiltFor", t.footerBuiltFor);
+
+  setText("calendarFooter",
+    '⚠ ' + t.calendarFooter +
+    ' <a class="underline" href="https://www.ibps.in" target="_blank">ibps.in</a>, ' +
+    '<a class="underline" href="https://www.sbi.co.in/careers" target="_blank">sbi.co.in/careers</a>, ' +
+    '<a class="underline" href="https://opportunities.rbi.org.in" target="_blank">opportunities.rbi.org.in</a>, ' +
+    '<a class="underline" href="https://www.nabard.org" target="_blank">nabard.org</a>.');
+
+  setText("excludedBlock", `
+    <div class="p-6 rounded-2xl bg-rose/5 border border-rose/20">
+      <h3 class="font-bold text-rose mb-3 flex items-center gap-2">
+        <span class="w-2 h-2 rounded-full bg-rose"></span>${t.excludedTitle}
+      </h3>
+      <ul class="text-sm text-ink/70 space-y-1.5 leading-relaxed">
+        ${t.excludedItems.map(([n, d]) => `<li>• <strong>${n}</strong> — ${d}</li>`).join("")}
+      </ul>
+      <p class="mt-3 text-xs text-ink/60 italic">${t.excludedNote}</p>
+    </div>`);
+
+  setText("hiddenAdvantage", `
+    <div class="p-6 rounded-2xl bg-gold/10 border border-gold/30">
+      <h3 class="font-bold text-navy mb-2">${t.hiddenAdvantage.title}</h3>
+      <p class="text-ink/70 text-sm leading-relaxed">${t.hiddenAdvantage.body}</p>
+    </div>`);
+
+  setText("combosBlock", `
+    <div class="p-6 rounded-2xl bg-white/5 border border-white/10">
+      <h4 class="font-bold text-gold mb-3">${t.combosTitle}</h4>
+      <ul class="text-sm text-white/80 space-y-2">
+        ${t.combos.map(([k, v]) => `<li><strong class="text-white">${k}</strong> ${v}</li>`).join("")}
+      </ul>
+    </div>`);
+
+  setText("takeawaysBlock", `
+    <div class="p-6 rounded-2xl bg-navy text-white">
+      <h4 class="font-bold text-gold mb-3">Recurring takeaways</h4>
+      <ol class="text-sm text-white/80 space-y-2 list-decimal list-inside">
+        ${t.takeaways.map(([k, v]) => `<li><strong>${k}</strong> — ${v}</li>`).join("")}
+      </ol>
+    </div>`);
+}
+
 function renderAll() {
+  renderTexts(D.texts);
 
 // -------- Countdown --------
 function updateCountdown() {

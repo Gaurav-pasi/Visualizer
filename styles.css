@@ -1,4 +1,4 @@
-/* Banking Roadmap — custom styles on top of Tailwind */
+/* Banking Roadmap — custom styles + comprehensive dark-mode contrast */
 
 html { scroll-behavior: smooth; }
 
@@ -6,22 +6,7 @@ body {
   font-feature-settings: "ss01", "cv11";
 }
 
-/* Subtle paper texture for hero */
 section { position: relative; }
-
-/* Dark mode overrides (simple) */
-.dark body { background: #0a0e1a; color: #f7f5f0; }
-.dark header { background: rgba(10, 14, 26, 0.8); border-color: rgba(255,255,255,0.1); }
-.dark .bg-bg { background: #0a0e1a; }
-.dark .bg-white { background: #131826; color: #f7f5f0; }
-.dark .text-ink { color: #f7f5f0; }
-.dark .text-ink\/70 { color: rgba(247,245,240,0.75); }
-.dark .text-ink\/60 { color: rgba(247,245,240,0.6); }
-.dark .text-ink\/50 { color: rgba(247,245,240,0.5); }
-.dark .border-ink\/10 { border-color: rgba(255,255,255,0.1); }
-.dark .border-ink\/5 { border-color: rgba(255,255,255,0.05); }
-.dark .bg-ink\/5 { background: rgba(255,255,255,0.05); }
-.dark .bg-ink\/2 { background: rgba(255,255,255,0.02); }
 
 /* Custom scrollbar */
 ::-webkit-scrollbar { width: 10px; height: 10px; }
@@ -29,17 +14,127 @@ section { position: relative; }
 ::-webkit-scrollbar-thumb { background: rgba(15, 28, 63, 0.2); border-radius: 999px; }
 ::-webkit-scrollbar-thumb:hover { background: rgba(15, 28, 63, 0.4); }
 
-/* Smooth list checkboxes */
 details[open] summary svg { transform: rotate(180deg); }
 
-/* Hero glow */
-@keyframes glow {
-  0%, 100% { opacity: 0.5; transform: translate(0,0); }
-  50% { opacity: 0.8; transform: translate(20px, -10px); }
+@media print {
+  header, footer, .yt-tab, #lockScreen, #mdBtn { display: none !important; }
+  body { background: white; color: black; }
 }
 
-/* Print styles for the roadmap */
-@media print {
-  header, footer, .yt-tab { display: none !important; }
-  body { background: white; }
+/* ========================================================
+   DARK MODE — comprehensive contrast overrides
+   ======================================================== */
+.dark body {
+  background: #0a0e1a;
+  color: #f1efe9;
 }
+
+/* Header / Nav */
+.dark header {
+  background: rgba(10, 14, 26, 0.85) !important;
+  border-color: rgba(255,255,255,0.08);
+}
+.dark header a:hover { color: #c9a35d; }
+.dark header button {
+  border-color: rgba(255,255,255,0.2);
+  color: #f1efe9;
+}
+.dark header button:hover { background: rgba(255,255,255,0.05); }
+
+/* Backgrounds */
+.dark .bg-bg { background: #0a0e1a; }
+.dark .bg-white { background: #131826 !important; color: #f1efe9 !important; }
+.dark .bg-white\/70 { background: rgba(19, 24, 38, 0.85) !important; backdrop-filter: blur(8px); }
+.dark .bg-white\/60 { background: rgba(19, 24, 38, 0.75) !important; }
+.dark .bg-white\/5 { background: rgba(255,255,255,0.04); }
+.dark .bg-white\/10 { background: rgba(255,255,255,0.08); }
+
+/* Text — every shade */
+.dark .text-ink,
+.dark .text-ink\/90 { color: #f1efe9 !important; }
+.dark .text-ink\/80 { color: rgba(241,239,233,0.85) !important; }
+.dark .text-ink\/70 { color: rgba(241,239,233,0.78) !important; }
+.dark .text-ink\/60 { color: rgba(241,239,233,0.62) !important; }
+.dark .text-ink\/50 { color: rgba(241,239,233,0.5) !important; }
+.dark .text-ink\/40 { color: rgba(241,239,233,0.4) !important; }
+.dark .text-navy { color: #c9a35d !important; }                /* navy on dark bg → gold */
+.dark .text-accent { color: #6fa8ff !important; }              /* lighter blue */
+.dark .text-rose { color: #ff7a8c !important; }
+.dark .text-mint { color: #4ade80 !important; }
+.dark .text-gold { color: #e3c074 !important; }
+
+/* Borders */
+.dark .border-ink\/10 { border-color: rgba(255,255,255,0.1) !important; }
+.dark .border-ink\/20 { border-color: rgba(255,255,255,0.18) !important; }
+.dark .border-ink\/5 { border-color: rgba(255,255,255,0.05) !important; }
+
+/* Tinted backgrounds (cards, badges) */
+.dark .bg-ink\/5 { background: rgba(255,255,255,0.05) !important; }
+.dark .bg-ink\/10 { background: rgba(255,255,255,0.08) !important; }
+.dark .bg-ink\/2 { background: rgba(255,255,255,0.025) !important; }
+.dark .hover\:bg-ink\/5:hover { background: rgba(255,255,255,0.05) !important; }
+.dark .hover\:bg-ink\/10:hover { background: rgba(255,255,255,0.08) !important; }
+.dark .hover\:bg-ink\/2:hover { background: rgba(255,255,255,0.03) !important; }
+
+/* Coloured tints stay visible — bump contrast */
+.dark .bg-mint\/10 { background: rgba(74, 222, 128, 0.15) !important; }
+.dark .bg-mint\/15 { background: rgba(74, 222, 128, 0.18) !important; }
+.dark .bg-mint\/20 { background: rgba(74, 222, 128, 0.18) !important; }
+.dark .bg-rose\/5 { background: rgba(255, 122, 140, 0.08) !important; }
+.dark .bg-rose\/10 { background: rgba(255, 122, 140, 0.12) !important; }
+.dark .bg-rose\/15 { background: rgba(255, 122, 140, 0.18) !important; }
+.dark .bg-rose\/20 { background: rgba(255, 122, 140, 0.18) !important; }
+.dark .bg-accent\/10 { background: rgba(111, 168, 255, 0.13) !important; }
+.dark .bg-accent\/15 { background: rgba(111, 168, 255, 0.18) !important; }
+.dark .bg-accent\/20 { background: rgba(111, 168, 255, 0.2) !important; }
+.dark .bg-gold\/10 { background: rgba(227, 192, 116, 0.12) !important; }
+.dark .bg-gold\/20 { background: rgba(227, 192, 116, 0.18) !important; }
+.dark .bg-gold\/30 { background: rgba(227, 192, 116, 0.25) !important; }
+.dark .bg-navy\/10 { background: rgba(27, 51, 122, 0.3) !important; }
+.dark .bg-navy\/20 { background: rgba(27, 51, 122, 0.4) !important; }
+
+/* Gradient cards: re-tone in dark */
+.dark .bg-gradient-to-br.from-rose\/20 { background: linear-gradient(to bottom right, rgba(255,122,140,0.18), rgba(255,122,140,0.05)) !important; }
+.dark .bg-gradient-to-br.from-accent\/20 { background: linear-gradient(to bottom right, rgba(111,168,255,0.18), rgba(111,168,255,0.05)) !important; }
+.dark .bg-gradient-to-br.from-navy\/20 { background: linear-gradient(to bottom right, rgba(60,90,180,0.25), rgba(60,90,180,0.06)) !important; }
+.dark .bg-gradient-to-br.from-mint\/20 { background: linear-gradient(to bottom right, rgba(74,222,128,0.2), rgba(74,222,128,0.05)) !important; }
+.dark .bg-gradient-to-br.from-gold\/30 { background: linear-gradient(to bottom right, rgba(227,192,116,0.25), rgba(227,192,116,0.07)) !important; }
+
+/* Hero gradient overlay */
+.dark .from-navy\/5 { --tw-gradient-from: rgba(15, 28, 63, 0.4) !important; }
+.dark .via-bg { --tw-gradient-via: #0a0e1a !important; }
+.dark .from-gold\/10 { --tw-gradient-from: rgba(227, 192, 116, 0.1) !important; }
+.dark .to-gold\/10 { --tw-gradient-to: rgba(227, 192, 116, 0.08) !important; }
+
+/* Inputs */
+.dark input[type="password"],
+.dark input[type="text"],
+.dark input[type="email"] {
+  color: #f1efe9;
+}
+
+/* Tables */
+.dark table thead { background: rgba(255,255,255,0.04); color: rgba(241,239,233,0.7); }
+.dark table tbody tr { border-color: rgba(255,255,255,0.06); }
+.dark table tbody tr:hover { background: rgba(255,255,255,0.03); }
+
+/* Make 'Includes:' labels & details readable on dark */
+.dark .text-white\/70 { color: rgba(255,255,255,0.78) !important; }
+.dark .text-white\/60 { color: rgba(255,255,255,0.65) !important; }
+
+/* Focus rings always visible */
+.dark *:focus-visible {
+  outline: 2px solid #c9a35d;
+  outline-offset: 2px;
+}
+
+/* Footer link hover on dark */
+.dark footer a:hover { color: #c9a35d !important; }
+
+/* ========================================================
+   LIGHT MODE — small contrast nudges
+   ======================================================== */
+/* Hero countdown digits readable on light cards */
+.text-accent { color: #1d4ed8; }
+.text-mint { color: #059669; }
+.text-rose { color: #e11d48; }

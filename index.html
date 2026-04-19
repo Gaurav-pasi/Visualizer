@@ -28,6 +28,7 @@
     },
   };
 </script>
+<link rel="icon" href="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='6' fill='%230f1c3f'/><text x='50%25' y='55%25' text-anchor='middle' dominant-baseline='middle' font-family='Georgia,serif' font-size='20' font-weight='700' fill='%23c9a35d'>B</text></svg>" />
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600;9..144,700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -72,10 +73,7 @@
           <svg class="absolute left-0 bottom-0 w-full" height="10" viewBox="0 0 200 10" preserveAspectRatio="none"><path d="M0 8 Q100 0 200 8" stroke="#c9a35d" stroke-width="3" fill="none"/></svg>
         </span>
       </h1>
-      <p class="mt-6 text-lg md:text-xl text-ink/70 leading-relaxed">
-        A complete visual roadmap to the August 2026 banking exam wave — SBI PO, IBPS PO/Clerk, RBI Grade B, NABARD &amp; more.
-        Verified syllabus, topper-validated YouTube playlists, paid course comparison, and a day-by-day 16-week plan.
-      </p>
+      <p id="heroSubtitle" class="mt-6 text-lg md:text-xl text-ink/70 leading-relaxed">&nbsp;</p>
 
       <!-- Countdown -->
       <div class="mt-10 grid grid-cols-2 sm:grid-cols-4 gap-3 max-w-2xl">
@@ -120,29 +118,14 @@
     <div>
       <div class="text-xs uppercase tracking-widest text-gold font-bold mb-2">Section 01</div>
       <h2 class="font-serif text-4xl md:text-5xl font-bold">The Banking Exam Universe</h2>
-      <p class="text-ink/60 mt-3 max-w-2xl">All exams below are confirmed open to a BSc IT (3-yr) graduate. Specialist IT-officer posts requiring B.E./MCA are excluded.</p>
+      <p id="examsSubtitle" class="text-ink/60 mt-3 max-w-2xl">&nbsp;</p>
     </div>
-    <div class="text-sm bg-mint/10 text-mint border border-mint/30 px-4 py-2 rounded-full font-medium">
-      ✓ 9 exams eligible
-    </div>
+    <div id="examsBadge" class="text-sm bg-mint/10 text-mint border border-mint/30 px-4 py-2 rounded-full font-medium">&nbsp;</div>
   </div>
 
   <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-5" id="examsGrid"></div>
 
-  <!-- Excluded exams -->
-  <div class="mt-12 p-6 rounded-2xl bg-rose/5 border border-rose/20">
-    <h3 class="font-bold text-rose mb-3 flex items-center gap-2">
-      <span class="w-2 h-2 rounded-full bg-rose"></span>
-      Excluded for BSc IT (3-yr) — these need 4-yr B.E./B.Tech or MCA
-    </h3>
-    <ul class="text-sm text-ink/70 space-y-1.5 leading-relaxed">
-      <li>• <strong>IBPS SO IT Officer Scale-I</strong> — needs 4-yr Engg in CS/IT/Electronics or PG</li>
-      <li>• <strong>SEBI Grade A IT stream</strong> — needs B.E./B.Tech CS/IT or MCA/MSc IT</li>
-      <li>• <strong>LIC AAO IT Specialist</strong> — needs B.E./B.Tech IT/CS or MCA</li>
-      <li>• <strong>IBPS SO HR/Marketing/Agri/Law/Rajbhasha</strong> — domain-specific PG required</li>
-    </ul>
-    <p class="mt-3 text-xs text-ink/60 italic">💡 Completing MCA later (1.5–2 yrs) unlocks all of these — they pay ₹55k–₹70k starting with far less competition.</p>
-  </div>
+  <div id="excludedBlock" class="mt-12"></div>
 </section>
 
 <!-- ============== CALENDAR ============== -->
@@ -151,18 +134,15 @@
     <div class="mb-12">
       <div class="text-xs uppercase tracking-widest text-gold font-bold mb-2">Section 02</div>
       <h2 class="font-serif text-4xl md:text-5xl font-bold">Exam Calendar 2026–27</h2>
-      <p class="text-white/60 mt-3 max-w-2xl">Visual timeline of every prelims and mains date you should circle on the calendar.</p>
+      <p id="calendarSubtitle" class="text-white/60 mt-3 max-w-2xl">&nbsp;</p>
     </div>
 
     <div class="relative">
-      <!-- Timeline -->
       <div class="absolute left-4 md:left-1/2 top-0 bottom-0 w-px bg-white/20"></div>
       <div id="timeline" class="space-y-8"></div>
     </div>
 
-    <div class="mt-12 text-sm text-white/60 italic">
-      ⚠ Final dates may shift — bookmark <a class="underline" href="https://www.ibps.in" target="_blank">ibps.in</a>, <a class="underline" href="https://www.sbi.co.in/careers" target="_blank">sbi.co.in/careers</a>, <a class="underline" href="https://opportunities.rbi.org.in" target="_blank">opportunities.rbi.org.in</a>, <a class="underline" href="https://www.nabard.org" target="_blank">nabard.org</a>.
-    </div>
+    <div id="calendarFooter" class="mt-12 text-sm text-white/60 italic">&nbsp;</div>
   </div>
 </section>
 
@@ -171,7 +151,7 @@
   <div class="mb-12">
     <div class="text-xs uppercase tracking-widest text-gold font-bold mb-2">Section 03</div>
     <h2 class="font-serif text-4xl md:text-5xl font-bold">BSc IT Eligibility Checker</h2>
-    <p class="text-ink/60 mt-3 max-w-2xl">Live verification — every generalist banking exam accepts "graduation in any discipline".</p>
+    <p id="eligibilitySubtitle" class="text-ink/60 mt-3 max-w-2xl">&nbsp;</p>
   </div>
 
   <div class="overflow-x-auto rounded-2xl border border-ink/10 bg-white">
@@ -187,12 +167,7 @@
     </table>
   </div>
 
-  <div class="mt-8 p-6 rounded-2xl bg-gold/10 border border-gold/30">
-    <h3 class="font-bold text-navy mb-2">⚡ Your Hidden Advantage</h3>
-    <p class="text-ink/70 text-sm leading-relaxed">
-      The <strong>Computer Aptitude</strong> section in IBPS PO Mains is worth <strong>45 marks</strong>. Most arts/commerce aspirants struggle with networking, OS, DBMS basics — for you, it's essentially free marks. Light revision = 35+/45.
-    </p>
-  </div>
+  <div id="hiddenAdvantage" class="mt-8"></div>
 </section>
 
 <!-- ============== SYLLABUS ============== -->
@@ -201,7 +176,7 @@
     <div class="mb-12">
       <div class="text-xs uppercase tracking-widest text-gold font-bold mb-2">Section 04</div>
       <h2 class="font-serif text-4xl md:text-5xl font-bold">Detailed Syllabus</h2>
-      <p class="text-ink/60 mt-3 max-w-2xl">~80% common across SBI/IBPS/RBI/NABARD. Master the core 4 subjects, then layer specialty topics.</p>
+      <p id="syllabusSubtitle" class="text-ink/60 mt-3 max-w-2xl">&nbsp;</p>
     </div>
 
     <div id="syllabusAccordion" class="space-y-3"></div>
@@ -213,7 +188,7 @@
   <div class="mb-12">
     <div class="text-xs uppercase tracking-widest text-gold font-bold mb-2">Section 05</div>
     <h2 class="font-serif text-4xl md:text-5xl font-bold">Best YouTube Playlists</h2>
-    <p class="text-ink/60 mt-3 max-w-2xl">Hand-picked, topper-validated. Pick <strong>1 channel per subject</strong> — switching is the #1 reason aspirants stall.</p>
+    <p id="youtubeSubtitle" class="text-ink/60 mt-3 max-w-2xl">&nbsp;</p>
   </div>
 
   <!-- Subject tabs -->
@@ -235,7 +210,7 @@
     <div class="mb-12">
       <div class="text-xs uppercase tracking-widest text-gold font-bold mb-2">Section 06</div>
       <h2 class="font-serif text-4xl md:text-5xl font-bold">Best Paid Courses</h2>
-      <p class="text-white/60 mt-3 max-w-2xl">Vetted from Quora, Reddit & 2024–25 topper interviews. Only buy after 2 weeks of free YouTube to know your weak areas.</p>
+      <p id="paidSubtitle" class="text-white/60 mt-3 max-w-2xl">&nbsp;</p>
     </div>
 
     <h3 class="text-gold font-semibold uppercase tracking-wider text-xs mb-4">Bank PO / Clerk</h3>
@@ -244,16 +219,7 @@
     <h3 class="text-gold font-semibold uppercase tracking-wider text-xs mb-4">RBI Grade B / NABARD</h3>
     <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-5 mb-8" id="paidRBI"></div>
 
-    <div class="mt-10 p-6 rounded-2xl bg-white/5 border border-white/10">
-      <h4 class="font-bold text-gold mb-3">🎯 Topper-Validated Combos</h4>
-      <ul class="text-sm text-white/80 space-y-2">
-        <li><strong class="text-white">Best (₹35k):</strong> Anuj Jindal (ESI/answer-writing) + EduTap (F&M) + Oliveboard (mocks)</li>
-        <li><strong class="text-white">Budget (₹15k):</strong> ixamBee full course + Oliveboard mocks</li>
-        <li><strong class="text-white">Self-study (₹5k):</strong> Anuj Jindal YouTube + Ramesh Singh Indian Economy + Oliveboard mocks</li>
-        <li><strong class="text-white">Bank PO only (₹6k):</strong> Adda247 Bank Maha Pack OR Oliveboard Super Elite</li>
-        <li><strong class="text-white">Tightest (₹2k):</strong> Career Will + free YouTube + ₹999 PracticeMock series</li>
-      </ul>
-    </div>
+    <div id="combosBlock" class="mt-10"></div>
   </div>
 </section>
 
@@ -262,7 +228,7 @@
   <div class="mb-12">
     <div class="text-xs uppercase tracking-widest text-gold font-bold mb-2">Section 07</div>
     <h2 class="font-serif text-4xl md:text-5xl font-bold">Your 16-Week Roadmap</h2>
-    <p class="text-ink/60 mt-3 max-w-2xl">19 Apr 2026 → 23 Aug 2026 (IBPS PO Prelims). ~575 study hours available before SBI PO Prelims.</p>
+    <p id="roadmapSubtitle" class="text-ink/60 mt-3 max-w-2xl">&nbsp;</p>
   </div>
 
   <!-- Phase cards -->
@@ -303,21 +269,12 @@
     <div class="mb-12">
       <div class="text-xs uppercase tracking-widest text-gold font-bold mb-2">Section 08</div>
       <h2 class="font-serif text-4xl md:text-5xl font-bold">Watch Toppers First</h2>
-      <p class="text-ink/60 mt-3 max-w-2xl">One evening of 4 topper interviews beats a month of "expert tips" videos.</p>
+      <p id="toppersSubtitle" class="text-ink/60 mt-3 max-w-2xl">&nbsp;</p>
     </div>
 
     <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-5" id="topperGrid"></div>
 
-    <div class="mt-10 p-6 rounded-2xl bg-navy text-white">
-      <h4 class="font-bold text-gold mb-3">Recurring takeaways</h4>
-      <ol class="text-sm text-white/80 space-y-2 list-decimal list-inside">
-        <li><strong>General Awareness</strong> is the differentiator — toppers spend MORE time on GA than quant/reasoning in the last 60 days.</li>
-        <li><strong>One teacher per subject</strong> — switching channels mid-prep is the #1 mistake.</li>
-        <li><strong>Mock analysis &gt; mock attempts</strong> — 1 mock + 2h analysis &gt; 3 mocks rushed.</li>
-        <li><strong>Don't skip descriptive</strong> — many cracked SBI PO purely because their essay/letter score was 35+/50.</li>
-        <li><strong>6 months of focused prep</strong> is enough for a fresh graduate.</li>
-      </ol>
-    </div>
+    <div id="takeawaysBlock" class="mt-10"></div>
   </div>
 </section>
 
@@ -337,7 +294,7 @@
     <div class="mb-12">
       <div class="text-xs uppercase tracking-widest text-gold font-bold mb-2">Section 10</div>
       <h2 class="font-serif text-4xl md:text-5xl font-bold">Next 7 Days</h2>
-      <p class="text-white/70 mt-3 max-w-2xl">Stop reading. Start doing. These five steps determine if you'll write the August exam ready or unprepared.</p>
+      <p id="actionsSubtitle" class="text-white/70 mt-3 max-w-2xl">&nbsp;</p>
     </div>
 
     <ol class="space-y-4 max-w-4xl" id="actionList"></ol>
@@ -350,7 +307,7 @@
     <div class="grid md:grid-cols-4 gap-8 mb-8">
       <div class="md:col-span-2">
         <div class="font-serif text-2xl font-bold text-white mb-2">Banking Roadmap 2026</div>
-        <p class="text-sm leading-relaxed">A visual companion to the Banking Exams 2026 roadmap markdown — built for a BSc IT graduate in Mumbai targeting the August 2026 prelims wave.</p>
+        <p id="footerTagline" class="text-sm leading-relaxed">&nbsp;</p>
       </div>
       <div>
         <h4 class="text-white font-semibold mb-3 text-sm">Official Sites</h4>
@@ -373,7 +330,7 @@
     </div>
     <div class="border-t border-white/10 pt-6 text-xs text-white/50 flex flex-wrap justify-between gap-3">
       <div>Last updated: 19 April 2026 · Verify exam dates from official sources before applying.</div>
-      <div>Built for <strong class="text-white">Mumbai · BSc IT · 4–5h weekday + 10h weekend</strong></div>
+      <div>Built for <strong id="footerBuiltFor" class="text-white">&nbsp;</strong></div>
     </div>
   </div>
 </footer>

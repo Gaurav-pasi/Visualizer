@@ -5,6 +5,9 @@ Banking_Exams_2026_Roadmap.md
 encrypt.js
 decrypt-test.js
 
+# Local screenshots from testing
+screenshot-*.png
+
 # OS / editor cruft
 .DS_Store
 Thumbs.db
